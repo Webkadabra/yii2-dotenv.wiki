@@ -16,5 +16,5 @@ To be able to use this package over parent ` yiithings/yii2-dotenv` package, all
   }
 ```
 
-Now, whe you do `compose rupdate yiithings/yii2-dotenv` or `composer require yiithings/yii2-dotenv` you will receive code from forked repo.
+Now, when you do `composer update yiithings/yii2-dotenv` or `composer require yiithings/yii2-dotenv` you will receive code from forked repo.
 
